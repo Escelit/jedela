@@ -1,0 +1,74 @@
+.custom-bullets li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-80%);
+  font-weight: 800;
+  font-size: 28px;
+  font-family: cursive;
+}
+
+.custom-bullets .custom-bullet-1::before {
+  content: "01.";
+}
+.custom-bullets .custom-bullet-2::before {
+  content: "02.";
+}
+.custom-bullets .custom-bullet-3::before {
+  content: "03.";
+}
+.custom-bullets .custom-bullet-4::before {
+  content: "04.";
+}
+
+/* .swiper-button-prev,
+.swiper-button-next {
+  color: red;
+  background-color: red;
+}
+.swiper-button-prev::after,.swiper-button-prev::after {
+  font-size: 30px;
+}
+.swiper {
+  background-color: orange;
+} */
+
+/* swiper-container {
+  background-color: orange;
+} */
+
+swiper-container::part(button-next),
+swiper-container::part(button-prev) {
+  width: 15px;
+  color: green;
+}
+
+swiper-container::part(button-next) {
+  right: -12px;
+}
+
+swiper-container::part(button-prev) {
+  left: -12px;
+}
+
+swiper-container::part(container) {
+  overflow: visible;
+}
+
+swiper-container::part(wrapper) {
+  /* overflow-y: visible !important; */
+  align-items: center;
+}
+
+swiper-container::part(pagination) {
+  bottom: -20px;
+}
+swiper-container::part(bullet) {
+  background-color: green;
+}
+
+swiper-container::part(bullet-active) {
+  background-color: green;
+  opacity: 1;
+}

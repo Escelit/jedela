@@ -1,0 +1,30 @@
+<div class="flip-card w-[300px] h-[210px]">
+  <div class="flip-card-inner">
+    <div class="flip-card-front size-full shadow flex items-center p-2.5">
+      <div class="card">
+        <div class="card-header">
+          <h1 class="text-[16px] p-3 text-green-500 text-shadow-sm">
+            {{title()}}
+          </h1>
+          <div class="icon size-15 mx-auto bg-green-500 p-3 rounded-full">
+            <img [src]="image1()" class="w-full" />
+          </div>
+        </div>
+        <div class="card-body py-4.5">
+          <p>
+            <ng-content></ng-content>
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="flip-card-back rounded-2xl">
+      <div class="size-full">
+        <img
+          [src]="image2()"
+          alt="music"
+          class="size-full object-cover rounded-xl"
+        />
+      </div>
+    </div>
+  </div>
+</div>

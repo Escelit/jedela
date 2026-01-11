@@ -1,0 +1,158 @@
+<!-- Hero Section -->
+
+<div
+  style="background-image: url('bg-1.jpg')"
+  class="w-full h-70 bg-no-repeat bg-center sm:bg-position-[50%_20%] bg-cover object-cover relative flex items-end px-7 pb-12"
+>
+  <div class="absolute bg-black inset-0 opacity-65"></div>
+  <div class="text-white relative container">
+    <h1 class="text-5xl font-medium">Our Services</h1>
+    <p class="italic text-xl">Talent & Skill Development for Young Minds</p>
+  </div>
+</div>
+
+<!-- Hero Section Ends -->
+
+<!-- Attribute Section -->
+
+<section
+  class="container py-6 text-sm md:grid grid-cols-2 gap-x-3 bg-amber-20 sm:py-10 text-gray-600"
+>
+  <div class="">
+    <h1 class="font-[400] text-3xl py-3 text-blue-400 text-center">
+      Unlock Your Child's Potential
+    </h1>
+    <p>
+      At Jedela Educational Services, we nurture creativity, confidence, and
+      21st-century skills through fun, hands-on programs.
+    </p>
+    <ul>
+      <li class="py-1.5">
+        <img src="check.png" class="size-5 inline-block pr-2" />Safe, inclusive
+        environment
+      </li>
+      <li class="py-1.5">
+        <img src="check.png" class="size-5 inline-block pr-2" />Tailored for all
+        ages ( 9-18 years)
+      </li>
+      <li class="py-1.5">
+        <img src="check.png" class="size-5 inline-block pr-2" />
+        Flexible sessions ( after-school, weekends, holidays)
+      </li>
+    </ul>
+  </div>
+  <div class="grid grid-cols-12 gap-2.5 grid-rows-12 grid-flow-col-dense">
+    <div class="col-span-6 row-span-6 shadow rounded-2xl">
+      <img src="grid-1.jpg" class="size-ful object-cover rounded-2xl" />
+    </div>
+    <div class="col-span-6 row-start-2 row-end-11 shadow rounded-2xl">
+      <img src="grid-2.jpg" class="w-full h-full object-cover rounded-2xl" />
+    </div>
+    <div class="col-span-6 row-span-6 shadow rounded-2xl">
+      <img src="grid-3.jpg" class="size-ful object-cover rounded-2xl" />
+    </div>
+  </div>
+</section>
+
+<!-- Attribute Section Ends -->
+
+<main class="container text-gray-700 text-center">
+  <h1
+    class="text-2xl font-[400] p-4 font-[cursive] bg-no-repeat bg-contain bg-center"
+    style="background-image: url(paint.jpeg)"
+  >
+    Skills Your Child Will Master
+  </h1>
+  <div class="flex flex-wrap gap-4 justify-center items-center">
+    <app-card title="Music Programs" image1="music-icon.png" image2="music.jpg"
+      >Vocal control, instrument mastery, rhythm, and performance confidence
+    </app-card>
+
+    <app-card title="ICT Training" image1="computer.png" image2="computer.jpg"
+      >Coding, digital literacy, problem-solving, and tech creativity.
+    </app-card>
+
+    <app-card title="Dance Classes" image1="dancing.png" image2="dance.jpg">
+      Coordination, discipline, teamwork, and artistic expression.
+    </app-card>
+
+    <app-card
+      title="Art & Craft"
+      image1="handicraft.png"
+      image2="handicraft.jpg"
+      >Fine motor skills, creative thinking, and visual storytelling.
+    </app-card>
+
+    <app-card title="After-School Care" image1="patient.png" image2="party.jpg"
+      >Time management, collaborative learning, and academic support.
+    </app-card>
+
+    <app-card title="Fun Activities" image1="party.png" image2="fun.jpg">
+      Leadership, critical thinking, and social skills through play.
+    </app-card>
+  </div>
+</main>
+
+<main class="bg-gray-50 my-10 pt-10">
+  <div class="container sm:flex sm:items-center">
+    <div class="flex-2/5 rounded-2xl">
+      <img src="choose.jpg" alt="" class="size-full object-cover rounded-2xl" />
+    </div>
+    <div class="p-4">
+      <h1
+        class="pb-10 text-2xl text-center text-green-500 font-[300] sm:text-5xl"
+      >
+        While Choose us
+      </h1>
+      <ul class="list-non custom-bullets">
+        <li
+          class="relative pl-[50px] mb-[25px] custom-bullet-1 border-b-[1px] pb-5 border-b-gray-300 before:text-green-500"
+        >
+          Experienced Instructors
+        </li>
+        <li
+          class="relative pl-[50px] mb-[25px] custom-bullet-2 border-b-[1px] pb-5 border-b-gray-300 before:text-green-500"
+        >
+          Safe & Engaging Environment s
+        </li>
+        <li
+          class="relative pl-[50px] mb-[25px] custom-bullet-3 border-b-[1px] pb-5 border-b-gray-300 before:text-green-500"
+        >
+          Flexible Programs (Group/Private)
+        </li>
+        <li
+          class="relative pl-[50px] mb-[25px] custom-bullet-4 pb-5 before:text-green-500"
+        >
+          Builds Confidence & Creativity
+        </li>
+      </ul>
+    </div>
+  </div>
+</main>
+
+<!-- Testimonial Section -->
+
+<main class="m-10 mt-15 text-center">
+  <h1 class="p-2 text-4xl font-[500] uppercase">Testimonial</h1>
+  <swiper-container
+    navigation="true"
+    loop="true"
+    css-mode="true"
+    slides-per-view="1"
+    pagination="true"
+    space-between="10"
+    [breakpoints]="{
+      '320': {slidesPerView: 1},
+      '640': {slidesPerView: 2},
+      '768': {slidesPerView: 3},
+      '1024': {slidesPerView: 4},
+    }"
+  >
+    @for (feedback of jedelaTestimonials; track $index) {
+    <swiper-slide>
+      <app-slide [jedelaFeedbacks]="feedback"></app-slide>
+    </swiper-slide>
+    }
+  </swiper-container>
+</main>
+<!-- Testimonial Section Ends-->
